@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>متجر المكملات الغذائية - amazon amazon</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css" />
+</head>
+<body>
+    <!-- شريط التنبيه العلوي -->
+    <div class="top-bar">
+        <p><i class="fas fa-shipping-fast"></i> توصيل مجاني للطلبات =100,000 | <i class="fas fa-phone"></i> للطلبات السريعة: 07800925175</p>
+    </div>
+
+    <!-- الهيدر -->
+    <header>
+        <div class="container">
+            <!-- اللوجو -->
+            <div class="logo">
+                <a href="#home">
+                    <i class="fas fa-dumbbell"></i>
+                    <div class="logo-text">
+                        <h1>amazoon<span>amazoon</span></h1>
+                        <p>متجر المكملات الغذائية</p>
+                    </div>
+                </a>
+            </div>
+
+            <!-- زر القائمة للموبايل -->
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <!-- القائمة الرئيسية -->
+            <nav class="main-nav" id="mainNav">
+                <ul class="nav-list">
+                    <li><a href="#home"><i class="fas fa-home"></i> الرئيسية</a></li>
+                    <li class="dropdown">
+                        <a href="#products"><i class="fas fa-capsules"></i> منتجاتنا <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-menu">
+                            <a href="#products" data-filter="all">جميع المنتجات</a>
+                            <a href="#products" data-filter="protein">البروتين</a>
+                            <a href="#products" data-filter="creatine">الكرياتين</a>
+                            <a href="#products" data-filter="amino">الأحماض الأمينية</a>
+                            <a href="#products" data-filter="energy">الطاقة والأداء</a>
+                        </div>
+                    </li>
+                    <li><a href="#contact"><i class="fas fa-phone-alt"></i> التواصل</a></li>
+                </ul>
+                
+                <!-- زر واتساب في القائمة للموبايل -->
+                <div class="mobile-whatsapp">
+                    <button class="btn-whatsapp" onclick="openWhatsApp()">
+                        <i class="https://api.whatsapp.com/send/?phone=07800925175&text&type=phone_number&app_absent=0"></i> واتساب
+                    </button>
+                </div>
+            </nav>
+
+            <!-- أزرار اللغة وواتساب للديسكتوب -->
+            <div class="header-actions">
+                <button class="btn-whatsapp" onclick="openWhatsApp()">
+                    <i class="https://api.whatsapp.com/send/?phone=07800925175&text&type=phone_number&app_absent=0"></i> واتساب
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- القسم الرئيسي -->
+    <main id="home">
+        <!-- السلايدر -->
+        <section class="hero-slider">
+            <div class="swiper-container">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide slide-1">
+                        <div class="slide-content">
+                            <h2>عروض  </h2>
+                            <p>خصم يصل إلى 40% على جميع منتجات البروتين</p>
+                            <button class="https://api.whatsapp.com/send/?phone=07800925175&text&type=phone_number&app_absent=0" onclick="openWhatsApp()">اطلب الآن</button>
+                        </div>
+                    </div>
+                    
+                    <div class="swiper-slide slide-2">
+                        <div class="slide-content">
+                            <h2>كرياتين عالي الجودة</h2>
+                            <p>أفضل أنواع الكرياتين بأسعار تنافسية</p>
+                            <button class="https://api.whatsapp.com/send/?phone=07800925175&text&type=phone_number&app_absent=0" onclick="scrollToProducts()">تصفح المنتجات</button>
+                        </div>
+                    </div>
+                    
+                    <div class="swiper-slide slide-3">
+                        <div class="slide-content">
+                            <h2>توصيل سريع</h2>
+                            <p>توصيل خلال 24 ساعة داخل المدينة</p>
+                            <button class="https://api.whatsapp.com/send/?phone=07800925175&text&type=phone_number&app_absent=0" onclick="scrollToContact()">تواصل معنا</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </section>
+
+        <!-- قسم المنتجات -->
+        <section class="products-section" id="products">
+            <div class="container">
+                <h2 class="section-title"><i class="fas fa-box-open"></i> منتجاتنا المميزة</h2>
+                
+                <!-- أزرار التصفية -->
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">الكل</button>
+                    <button class="filter-btn" data-filter="protein">البروتين</button>
+                    <button class="filter-btn" data-filter="creatine">الكرياتين</button>
+                    <button class="filter-btn" data-filter="amino">الأحماض الأمينية</button>
+                    <button class="filter-btn" data-filter="energy">الطاقة</button>
+                    <button class="filter-btn" data-filter="energy">وكالتنه الخاصه </button>
+                </div>
+                
+                <!-- المنتجات -->
+                <div class="products-grid">
+                    <!-- المنتج 1 -->
+                    <div class="product-card" data-category="protein">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1593095948071-474c5cc2989d?auto=format&fit=crop&w=400&q=80" alt="بروتين مصل اللبن">
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">بروتين</span>
+                            <h3 class="product-name">بروتين مصل اللبن الذهبي 2 كجم</h3>
+                            <p class="product-description">بروتين عالي الجودة، مصنوع من مصل اللبن المعزول، سريع الامتصاص لبناء العضلات والتعافي</p>
+                            <div class="product-price">180 ريال</div>
+                            <div class="product-actions">
+                                <button class="btn-details" onclick="showProductDetails(1)">
+                                    <i class="fas fa-info-circle"></i> التفاصيل
+                                </button>
+                                <button class="btn-buy" onclick="buyProduct(1)">
+                                    <i class="fab fa-whatsapp"></i> اشتري الآن
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- المنتج 2 -->
+                    <div class="product-card" data-category="creatine">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1623874106689-19c8d4cbd4c8?auto=format&fit=crop&w=400&q=80" alt="كرياتين مونوهيدرات">
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">كرياتين</span>
+                            <h3 class="product-name">كرياتين مونوهيدرات 500 جرام</h3>
+                            <p class="product-description">كرياتين نقي عالي الجودة لزيادة القوة وتحسين الأداء الرياضي</p>
+                            <div class="product-price">95 ريال</div>
+                            <div class="product-actions">
+                                <button class="btn-details" onclick="showProductDetails(2)">
+                                    <i class="fas fa-info-circle"></i> التفاصيل
+                                </button>
+                                <button class="btn-buy" onclick="buyProduct(2)">
+                                    <i class="fab fa-whatsapp"></i> اشتري الآن
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- المنتج 3 -->
+                    <div class="product-card" data-category="amino">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1599058917765-a780eda07a3e?auto=format&fit=crop&w=400&q=80" alt="أحماض أمينية">
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">أحماض أمينية</span>
+                            <h3 class="product-name">أحماض أمينية BCAA</h3>
+                            <p class="product-description">مكمل BCAA لتعافي العضلات ومنع الهدم أثناء التمرين. نسبة مثالية 2:1:1</p>
+                            <div class="product-price">120 ريال</div>
+                            <div class="product-actions">
+                                <button class="btn-details" onclick="showProductDetails(3)">
+                                    <i class="fas fa-info-circle"></i> التفاصيل
+                                </button>
+                                <button class="btn-buy" onclick="buyProduct(3)">
+                                    <i class="fab fa-whatsapp"></i> اشتري الآن
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- المنتج 4 -->
+                    <div class="product-card" data-category="energy">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=400&q=80" alt="بري ووركأوت">
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">طاقة</span>
+                            <h3 class="product-name">بري ووركأوت للطاقة</h3>
+                            <p class="product-description">مكمل قبل التمرين لزيادة الطاقة والتركيز والأداء. خالي من السكر</p>
+                            <div class="product-price">85 ريال</div>
+                            <div class="product-actions">
+                                <button class="btn-details" onclick="showProductDetails(4)">
+                                    <i class="fas fa-info-circle"></i> التفاصيل
+                                </button>
+                                <button class="btn-buy" onclick="buyProduct(4)">
+                                    <i class="fab fa-whatsapp"></i> اشتري الآن
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- المنتج 5 -->
+                    <div class="product-card" data-category="protein">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1627485937980-221c6c8e6c5a?auto=format&fit=crop&w=400&q=80" alt="بروتين كازين">
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">بروتين</span>
+                            <h3 class="product-name">بروتين كازين 1.8 كجم</h3>
+                            <p class="product-description">بروتين كازين للاستخدام الليلي، يمتص ببطء لمدة 8 ساعات. مثالي قبل النوم</p>
+                            <div class="product-price">200 ريال</div>
+                            <div class="product-actions">
+                                <button class="btn-details" onclick="showProductDetails(5)">
+                                    <i class="fas fa-info-circle"></i> التفاصيل
+                                </button>
+                                <button class="btn-buy" onclick="buyProduct(5)">
+                                    <i class="fab fa-whatsapp"></i> اشتري الآن
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- المنتج 6 -->
+                    <div class="product-card" data-category="energy">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=400&q=80" alt="مكمل حرق الدهون">
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">طاقة</span>
+                            <h3 class="product-name">مكمل حرق الدهون</h3>
+                            <p class="product-description">مكمل حراري لتعزيز حرق الدهون وزيادة التمثيل الغذائي. مكونات طبيعية</p>
+                            <div class="product-price">110 ريال</div>
+                            <div class="product-actions">
+                                <button class="btn-details" onclick="showProductDetails(6)">
+                                    <i class="fas fa-info-circle"></i> التفاصيل
+                                </button>
+                                <button class="btn-buy" onclick="buyProduct(6)">
+                                    <i class="fab fa-whatsapp"></i> اشتري الآن
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- المنتج 7 -->
+                    <div class="product-card" data-category="amino">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1584467735871-8db9ac8d0915?auto=format&fit=crop&w=400&q=80" alt="جلوتامين">
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">أحماض أمينية</span>
+                            <h3 class="product-name">جلوتامين 400 جرام</h3>
+                            <p class="product-description">جلوتامين نقي لتعافي العضلات وتقوية المناعة. نقاوة 99%</p>
+                            <div class="product-price">90 ريال</div>
+                            <div class="product-actions">
+                                <button class="btn-details" onclick="showProductDetails(7)">
+                                    <i class="fas fa-info-circle"></i> التفاصيل
+                                </button>
+                                <button class="btn-buy" onclick="buyProduct(7)">
+                                    <i class="fab fa-whatsapp"></i> اشتري الآن
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- المنتج 8 -->
+                    <div class="product-card" data-category="creatine">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1597074861083-9b2ca4e7e754?auto=format&fit=crop&w=400&q=80" alt="كرياتين HCL">
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">كرياتين</span>
+                            <h3 class="product-name">كرياتين HCL 300 جرام</h3>
+                            <p class="product-description">كرياتين HCL عالي الذوبان، أكثر فعالية وسرعة امتصاص. سهل على المعدة</p>
+                            <div class="product-price">130 ريال</div>
+                            <div class="product-actions">
+                                <button class="btn-details" onclick="showProductDetails(8)">
+                                    <i class="fas fa-info-circle"></i> التفاصيل
+                                </button>
+                                <button class="btn-buy" onclick="buyProduct(8)">
+                                    <i class="fab fa-whatsapp"></i> اشتري الآن
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم التواصل -->
+        <section class="contact-section" id="contact">
+            <div class="container">
+                <h2 class="section-title"><i class="fas fa-phone-alt"></i> تواصل معنا</h2>
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <div class="contact-item" onclick="callPhone()">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h3>الهاتف</h3>
+                                <p>07800925175</p>
+                            </div>
+                        </div>
+                        <div class="contact-item" onclick="openWhatsApp()">
+                            <i class="fab fa-whatsapp"></i>
+                            <div>
+                                <h3>واتساب</h3>
+                                <p>07800925175</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h3>أوقات العمل</h3>
+                                <p>9 صباحاً - 12 مساءً</p>
+                                <p>يومياً ما عدا الجمعة</p>
+                            </div>
+                        </div>
+                        <div class="contact-item" onclick="openLocation()">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h3>موقعنا</h3>
+                                <p>الرياض - حي العليا</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form">
+                        <form id="contactForm">
+                            <h3>أرسل رسالة</h3>
+                            <input type="text" placeholder="الاسم الكامل" required>
+                            <input type="tel" placeholder="رقم الهاتف" required>
+                            <input type="email" placeholder="البريد الإلكتروني">
+                            <textarea placeholder="رسالتك..." rows="4"></textarea>
+                            <button type="submit" class="btn-submit">إرسال الرسالة</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- الفوتر -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3><i class="fas fa-dumbbell"></i> POWERSUPP</h3>
+                    <p>متجر متخصص في المكملات الغذائية وبروتينات الرياضيين بجودة عالية وأسعار تنافسية.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="#home">الرئيسية</a></li>
+                        <li><a href="#products">منتجاتنا</a></li>
+                        <li><a href="#contact">التواصل</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>وسائل الدفع</h3>
+                    <div class="payment-methods">
+                        <i class="fas fa-money-bill-wave" title="نقداً"></i>
+                        <i class="fas fa-university" title="تحويل بنكي"></i>
+                    </div>
+                    <p class="payment-desc">نقداً عند الاستلام أو تحويل بنكي</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>© 2024 POWERSUPP. جميع الحقوق محفوظة</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- نافذة تفاصيل المنتج -->
+    <div class="product-modal-overlay" id="productModal">
+        <div class="product-modal">
+            <button class="close-modal" onclick="closeProductModal()">&times;</button>
+            <div class="product-details-modal">
+                <div class="product-image-modal">
+                    <img id="modalProductImage" src="" alt="">
+                </div>
+                <div class="product-content-modal">
+                    <h2 id="modalProductName"></h2>
+                    <div class="product-category-modal" id="modalProductCategory"></div>
+                    <div class="product-price-modal" id="modalProductPrice"></div>
+                    <div class="product-brand" id="modalProductBrand"></div>
+                    <div class="product-description-modal">
+                        <h3>تفاصيل المنتج:</h3>
+                        <p id="modalProductDescription"></p>
+                    </div>
+                    <button class="btn-buy-modal" id="modalBuyButton">
+                        <i class="fab fa-whatsapp"></i> اشتري الآن عبر واتساب
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- السكريبتات -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>
